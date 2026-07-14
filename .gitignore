@@ -1,0 +1,9 @@
+artifacts/*
+!artifacts/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+.DS_Store
+__pycache__/
+.pycache/
+*.pyc
+.env

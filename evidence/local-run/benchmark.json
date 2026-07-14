@@ -1,0 +1,31 @@
+{
+  "baseline_before_index": {
+    "iterations": 7,
+    "average_ms": 209.583,
+    "p50_ms": 175.856,
+    "p95_ms": 381.539,
+    "minimum_ms": 158.008,
+    "maximum_ms": 381.539
+  },
+  "baseline_after_index": {
+    "iterations": 7,
+    "average_ms": 162.79,
+    "p50_ms": 162.36,
+    "p95_ms": 178.109,
+    "minimum_ms": 156.693,
+    "maximum_ms": 178.109
+  },
+  "optimized": {
+    "iterations": 7,
+    "average_ms": 147.559,
+    "p50_ms": 146.559,
+    "p95_ms": 161.881,
+    "minimum_ms": 141.992,
+    "maximum_ms": 161.881
+  },
+  "validation": {
+    "business_results_equal": true,
+    "result_rows": 1000,
+    "captured_at": "2026-07-14T08:23:04.855077+00:00"
+  }
+}
